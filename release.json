@@ -1,10 +1,10 @@
 {
-  "tag": "v1.0.10",
-  "name": "Pathfinder 1.0.10",
-  "published_at": "2026-12-28T14:33:03Z",
-  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.10",
+  "tag": "v1.0.11",
+  "name": "Pathfinder 1.0.11",
+  "published_at": "2026-12-28T20:19:29Z",
+  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.11",
   "dmg_name": "Pathfinder.dmg",
-  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.10/Pathfinder.dmg",
-  "dmg_size": 10760794,
-  "notes": "The welcome no longer offers Sync with iCloud, which this build can't do. To keep your Macs alike, use Sync Macs through a folder, in Settings › General."
+  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.11/Pathfinder.dmg",
+  "dmg_size": 11474145,
+  "notes": "Four more icons for the Dock: Settings › Appearance › App icon dresses Pathfinder's globe as Skydeck, Meda, Pantry or Lexi Glass."
 }

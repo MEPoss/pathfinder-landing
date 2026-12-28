@@ -1,6 +1,6 @@
 name: Sync with the app
 
-# Tiene la landing allineata a MEPoss/bros:
+# Tiene la landing allineata a MEPoss/pathfinder:
 #  - release.json (versione, DMG, data) e il JSON-LD della pagina si aggiornano da soli;
 #  - se il README dell'app cambia (nuove funzioni), si apre una segnalazione con la differenza,
 #    così il testo della landing si aggiorna su quella base.
@@ -57,7 +57,7 @@ jobs:
           {
             echo "The app repo changed. The landing already has the new version and DMG link (release.json)."
             echo
-            echo "Latest release: **$TAG** — https://github.com/MEPoss/bros/releases/tag/$TAG"
+            echo "Latest release: **$TAG** — https://github.com/MEPoss/pathfinder/releases/tag/$TAG"
             echo
             if [ -f sync/readme.diff ]; then
               echo "README changes since the last sync (check whether the landing copy needs them):"

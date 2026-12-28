@@ -1,4 +1,4 @@
-/* brOS landing: lingua, shader dell'hero, effetto pixel sugli screenshot, apparizione allo scroll. Pubblicata da Vercel a ogni push su main. */
+/* Pathfinder landing: lingua, shader dell'hero, effetto pixel sugli screenshot, apparizione allo scroll. Pubblicata da Vercel a ogni push su main. */
 (function () {
   "use strict";
   var doc = document.documentElement;
@@ -6,12 +6,12 @@
 
   /* ---------- Lingua ---------- */
   var TITLES = {
-    it: "brOS · Il browser per Mac che tratta le tab come file",
-    en: "brOS · The Mac browser that treats tabs like files"
+    it: "Pathfinder · Il browser per Mac che tratta le tab come file",
+    en: "Pathfinder · The Mac browser that treats tabs like files"
   };
   var DESCS = {
-    it: "brOS è un browser per Mac gratuito che mostra le tab aperte come file in una finestra del Finder. Fork di Search, con un Workspace: Inbox, cartelle, scadenze.",
-    en: "brOS is a free Mac browser that shows your open tabs like files in a Finder window. A fork of Search with a Workspace: Inbox, folders, due dates."
+    it: "Pathfinder è un browser per Mac gratuito che mostra le tab aperte come file in una finestra del Finder. Fork di Search, con un Workspace: Inbox, cartelle, scadenze.",
+    en: "Pathfinder is a free Mac browser that shows your open tabs like files in a Finder window. A fork of Search with a Workspace: Inbox, folders, due dates."
   };
   function setLang(l, save) {
     doc.dataset.lang = l; doc.lang = l;
@@ -294,7 +294,7 @@
     var cached = null;
     try { cached = JSON.parse(sessionStorage.getItem("bros-rel") || "null"); } catch (e) {}
     if (cached && Date.now() - cached.at < 30 * 60 * 1000) { apply(cached.r); return; }
-    fetch("https://api.github.com/repos/MEPoss/bros/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
+    fetch("https://api.github.com/repos/MEPoss/pathfinder/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
       .then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); })
       .then(function (g) {
         var a = (g.assets || []).filter(function (s) { return /\.dmg$/i.test(s.name); })[0];
@@ -338,7 +338,7 @@
     mctx.font = '400 ' + (fs / cell) + 'px "Geist Pixel", "Geist Mono", monospace';
     mctx.textBaseline = "alphabetic"; mctx.fillStyle = "#000";
     var met = mctx.measureText("b");
-    mctx.fillText("brOS", 0, 0.04 * fs / cell + (met.actualBoundingBoxAscent || fs / cell * 0.75));
+    mctx.fillText("Pathfinder", 0, 0.04 * fs / cell + (met.actualBoundingBoxAscent || fs / cell * 0.75));
     mask = mctx.getImageData(0, 0, cols, rows).data;
     ctx = cv.getContext("2d"); img = ctx.createImageData(cols, rows);
     w.style.visibility = "hidden";

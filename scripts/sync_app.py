@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Allinea la landing all'app (MEPoss/bros). Solo libreria standard.
+"""Allinea la landing all'app (MEPoss/pathfinder). Solo libreria standard.
 
   - legge l'ultima release e il suo DMG  -> release.json (+ versione e data nel JSON-LD di index.html)
   - legge il README dell'app              -> se è cambiato dall'ultima volta, scrive sync/readme.diff
@@ -10,7 +10,7 @@ Con GITHUB_OUTPUT impostato (GitHub Actions) scrive release_changed / readme_cha
 """
 import difflib, json, os, re, urllib.request
 
-APP = "MEPoss/bros"
+APP = "MEPoss/pathfinder"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
 

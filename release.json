@@ -1,10 +1,10 @@
 {
-  "tag": "v1.0.7",
-  "name": "Bros 1.0.7",
-  "published_at": "2026-12-28T12:10:15Z",
-  "html_url": "https://github.com/MEPoss/bros/releases/tag/v1.0.7",
-  "dmg_name": "Bros.dmg",
-  "dmg_url": "https://github.com/MEPoss/bros/releases/download/v1.0.7/Bros.dmg",
-  "dmg_size": 10172513,
-  "notes": "Bros has its own icon: a dithered orange globe with a glass compass needle."
+  "tag": "v1.0.9",
+  "name": "Pathfinder 1.0.9",
+  "published_at": "2026-12-28T13:58:18Z",
+  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.9",
+  "dmg_name": "Pathfinder.dmg",
+  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.9/Pathfinder.dmg",
+  "dmg_size": 10760313,
+  "notes": "Bros is now Pathfinder: a new name and a new disk image. Your tabs, folders and settings stay where they were."
 }

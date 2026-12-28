@@ -258,6 +258,9 @@ h1 { text-wrap: balance; }
 h1 em { font-style: normal; }
 @media (max-width: 520px) {
   h1 br { display: none; }
+  /* Dentro il portfolio c'è anche il link di ritorno: resta solo l'icona, il nome non ci sta */
+  .back:not([hidden]) + .logo b { display: none; }
+  .nav-in { gap: 16px; }
   .cells { grid-template-columns: 1fr; }
   .btn { padding: 12px 18px; }
 }

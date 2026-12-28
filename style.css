@@ -41,7 +41,7 @@ html[data-lang="it"] [lang="en"], html[data-lang="en"] [lang="it"] { display: no
   border-bottom: 1px solid var(--line);
 }
 .nav-in { height: 100%; display: flex; align-items: center; gap: 24px; }
-.logo { text-decoration: none; font: 400 22px/1 var(--pixel); letter-spacing: 0; }
+.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font: 400 22px/1 var(--pixel); letter-spacing: 0; }
 .logo b { font-weight: 400; color: #fff; }
 /* Link di ritorno: visibile solo quando la pagina è dentro il portfolio (iframe) */
 .back { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; color: var(--muted); font-size: 14px;

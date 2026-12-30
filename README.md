@@ -1,7 +1,7 @@
 # Pathfinder landing
 
 Landing page for [Pathfinder](https://github.com/MEPoss/pathfinder), a Mac browser that treats open tabs like files.
-Live at https://www.ugopossenti.com/pathfinder/ (also https://bros.ugopossenti.com).
+Live at https://www.ugopossenti.com/pathfinder/ (also https://pathfinder.ugopossenti.com).
 
 Plain HTML, CSS and JS, no build step. Every push to `main` is published by Vercel.
 

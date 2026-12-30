@@ -16,7 +16,7 @@ P = lambda *a: os.path.join(ROOT, *a)
 
 
 def get(url):
-    headers = {"User-Agent": "bros-landing-sync"}
+    headers = {"User-Agent": "pathfinder-landing-sync"}
     token = os.environ.get("GITHUB_TOKEN")
     if token and url.startswith("https://api.github.com"):
         headers["Authorization"] = "Bearer " + token

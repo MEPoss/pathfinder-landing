@@ -42,7 +42,6 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Pathfinder",
-  "alternateName": "Bros (former name)",
   "description": "A Mac browser that shows open tabs like files in a Finder window. A fork of Search with a Workspace: Inbox, nested folders, due dates, tags, notes and snapshot views.",
   "applicationCategory": "BrowserApplication",
   "operatingSystem": "macOS 14 or later",
@@ -83,7 +82,7 @@
   // Lingua: scelta salvata, altrimenti quella del browser. Gira prima del rendering per evitare lampi.
   (function () {
     var d = document.documentElement, l = "";
-    try { l = localStorage.getItem("bros-lang") || ""; } catch (e) {}
+    try { l = localStorage.getItem("pathfinder-lang") || localStorage.getItem("bros-lang") || ""; } catch (e) {}
     if (l !== "it" && l !== "en") l = /^it/i.test(navigator.language || "") ? "it" : "en";
     d.dataset.lang = l; d.lang = l; d.classList.add("js");
   })();

@@ -21,7 +21,7 @@
     document.querySelectorAll("[data-set-lang]").forEach(function (b) {
       b.setAttribute("aria-pressed", String(b.dataset.setLang === l));
     });
-    if (save) { try { localStorage.setItem("bros-lang", l); } catch (e) {} }
+    if (save) { try { localStorage.setItem("pathfinder-lang", l); } catch (e) {} }
     // dentro il portfolio il titolo della scheda segue la lingua scelta
     try { if (window.self !== window.top) window.parent.document.title = TITLES[l]; } catch (e) {}
   }
@@ -292,14 +292,14 @@
     }
     function fallback() { fetch("release.json").then(function (x) { return x.json(); }).then(apply).catch(function () {}); }
     var cached = null;
-    try { cached = JSON.parse(sessionStorage.getItem("bros-rel") || "null"); } catch (e) {}
+    try { cached = JSON.parse(sessionStorage.getItem("pathfinder-rel") || "null"); } catch (e) {}
     if (cached && Date.now() - cached.at < 30 * 60 * 1000) { apply(cached.r); return; }
     fetch("https://api.github.com/repos/MEPoss/pathfinder/releases/latest", { headers: { Accept: "application/vnd.github+json" } })
       .then(function (x) { if (!x.ok) throw new Error(x.status); return x.json(); })
       .then(function (g) {
         var a = (g.assets || []).filter(function (s) { return /\.dmg$/i.test(s.name); })[0];
         var r = { tag: g.tag_name, published_at: g.published_at, dmg_name: a && a.name, dmg_url: a && a.browser_download_url, dmg_size: a && a.size };
-        try { sessionStorage.setItem("bros-rel", JSON.stringify({ at: Date.now(), r: r })); } catch (e) {}
+        try { sessionStorage.setItem("pathfinder-rel", JSON.stringify({ at: Date.now(), r: r })); } catch (e) {}
         apply(r);
       })
       .catch(fallback);

@@ -1,10 +1,10 @@
 {
-  "tag": "v1.0.11",
-  "name": "Pathfinder 1.0.11",
-  "published_at": "2026-12-28T20:19:29Z",
-  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.11",
+  "tag": "v1.0.12",
+  "name": "Pathfinder 1.0.12",
+  "published_at": "2026-12-30T19:49:12Z",
+  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.12",
   "dmg_name": "Pathfinder.dmg",
-  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.11/Pathfinder.dmg",
-  "dmg_size": 11474145,
-  "notes": "Four more icons for the Dock: Settings › Appearance › App icon dresses Pathfinder's globe as Skydeck, Meda, Pantry or Lexi Glass."
+  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.12/Pathfinder.dmg",
+  "dmg_size": 11720759,
+  "notes": "Pathfinder makes an entrance: a compass needle looks for the north and wakes up the globe, with its own sound. It plays once, the first time this version opens, on a new installation or after the update. A click, Esc, Space or Return skips it."
 }

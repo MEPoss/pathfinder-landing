@@ -1,10 +1,10 @@
 {
-  "tag": "v1.0.12",
-  "name": "Pathfinder 1.0.12",
-  "published_at": "2026-12-30T19:49:12Z",
-  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.12",
+  "tag": "v1.0.14",
+  "name": "Pathfinder 1.0.14",
+  "published_at": "2026-12-30T21:54:34Z",
+  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.14",
   "dmg_name": "Pathfinder.dmg",
-  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.12/Pathfinder.dmg",
-  "dmg_size": 11720759,
-  "notes": "Pathfinder makes an entrance: a compass needle looks for the north and wakes up the globe, with its own sound. It plays once, the first time this version opens, on a new installation or after the update. A click, Esc, Space or Return skips it."
+  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.14/Pathfinder.dmg",
+  "dmg_size": 11965274,
+  "notes": "Pathfinder's icon, in light: the same globe on cream, all in oranges. Pick it in Settings › Appearance › App icon."
 }

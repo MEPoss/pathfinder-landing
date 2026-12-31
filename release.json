@@ -1,10 +1,10 @@
 {
-  "tag": "v1.0.15",
-  "name": "Pathfinder 1.0.15",
-  "published_at": "2026-12-31T00:31:33Z",
-  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.15",
+  "tag": "v1.0.17",
+  "name": "Pathfinder 1.0.17",
+  "published_at": "2026-12-31T11:57:02Z",
+  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.17",
   "dmg_name": "Pathfinder.dmg",
-  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.15/Pathfinder.dmg",
-  "dmg_size": 11985502,
-  "notes": "Colours for the sidebar, as vivid as you like.\n\n- A space's menu › Colour…: up to three colours, picked on a grid laid over the colours themselves, with how strongly they show and how much grain.\n- The sidebar can be light, dark or like the app, whatever Settings and the rest are. Each space has its own.\n- The glass's Transparency and Grain are in Settings with spaces on too.\n- Essentials brought over from Zen go to the space Zen shows them in, not to every space."
+  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.17/Pathfinder.dmg",
+  "dmg_size": 12396838,
+  "notes": "Video Speed Controller, on Instagram too.\n\n- Video Speed Controller finds the videos a page adds after it has loaded, as Instagram does: they had no speed panel and ignored its keys."
 }

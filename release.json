@@ -1,10 +1,10 @@
 {
-  "tag": "v1.0.14",
-  "name": "Pathfinder 1.0.14",
-  "published_at": "2026-12-30T21:54:34Z",
-  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.14",
+  "tag": "v1.0.15",
+  "name": "Pathfinder 1.0.15",
+  "published_at": "2026-12-31T00:31:33Z",
+  "html_url": "https://github.com/MEPoss/pathfinder/releases/tag/v1.0.15",
   "dmg_name": "Pathfinder.dmg",
-  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.14/Pathfinder.dmg",
-  "dmg_size": 11965274,
-  "notes": "Pathfinder's icon, in light: the same globe on cream, all in oranges. Pick it in Settings › Appearance › App icon."
+  "dmg_url": "https://github.com/MEPoss/pathfinder/releases/download/v1.0.15/Pathfinder.dmg",
+  "dmg_size": 11985502,
+  "notes": "Colours for the sidebar, as vivid as you like.\n\n- A space's menu › Colour…: up to three colours, picked on a grid laid over the colours themselves, with how strongly they show and how much grain.\n- The sidebar can be light, dark or like the app, whatever Settings and the rest are. Each space has its own.\n- The glass's Transparency and Grain are in Settings with spaces on too.\n- Essentials brought over from Zen go to the space Zen shows them in, not to every space."
 }
